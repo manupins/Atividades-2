@@ -1,0 +1,65 @@
+    *{
+         margin: 0;
+    padding: 0;
+    }
+    body{
+    font-family:Arial;
+    background-image: url("download.png");
+    background-color: rgb(132, 211, 242);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;  
+    }
+
+   .titulo {
+    font-family: 'Oswald', sans-serif;
+    font-size: clamp(3rem, 15vw, 8rem);
+    color: #aa008e;
+    text-transform: uppercase;
+    line-height: 3;
+    text-shadow: 4px 4px 15px rgba(0,0,0,0.8); /* Aumentei o contraste da sombra */
+    margin-bottom: 10px;
+     position: absolute;
+  top: 90px;  /* 20px do topo */
+  right: 300px; /* 10px da direita */
+}
+
+.caixa-subtitulo {
+    display: inline-block;
+    background-color: rgba(15, 9, 107, 0.95);
+    padding: 12px 100px;
+    transform: rotate(-1.5deg);
+    position: absolute;
+  top: 400px;  /* 20px do topo */
+  right: 454px; /* 10px da direita */
+   color: #ffffff;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    @media (max-width: 768px) {
+    .titulo {
+        font-size: 3.5rem;
+    }
+    .moldura-img-simbolo {
+        width: 120px; /* Reduz a imagem no mobile */
+        bottom: 110px; /* Ajusta a posição para não ficar atrás do botão */
+    }
+}
