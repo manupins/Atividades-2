@@ -1,0 +1,51 @@
+body {
+    font-family:Arial;
+    background-image: url("fundo2.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;  
+
+}
+
+.box-citacao {
+    position: relative;
+    margin-top: 200px;
+    padding: 80px 20px;
+    background-color: rgba(4, 1, 10, 0.1); /* Fundo lilás bem clarinho */
+    border-radius: 15px;
+    text-align: center;
+}
+
+.jennie4{
+    position: absolute;
+  top: 150px;  
+  right: 1px;  
+   
+}
+
+.navegacao {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    padding-bottom: 40px;
+}
+
+.btn-voltar, .btn-proximo {
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border: 1px solid #BAA1E6;
+    padding: 8px 20px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover, .btn-proximo:hover {
+    background-color: #BAA1E6;
+    color: #2D1650;
+}
+
+
+

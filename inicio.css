@@ -5,7 +5,7 @@
     body{
     font-family:Arial;
     background-image: url("download.png");
-    background-color: rgb(132, 211, 242);
+    background-color: rgb(231, 132, 242);
     background-repeat: no-repeat;
     background-position: center;
     background-attachment: fixed;  
@@ -14,26 +14,73 @@
    .titulo {
     font-family: 'Oswald', sans-serif;
     font-size: clamp(3rem, 15vw, 8rem);
-    color: #aa008e;
+    color: #000000;
     text-transform: uppercase;
     line-height: 3;
     text-shadow: 4px 4px 15px rgba(0,0,0,0.8); /* Aumentei o contraste da sombra */
     margin-bottom: 10px;
      position: absolute;
-  top: 90px;  /* 20px do topo */
+  top: 150px;  /* 20px do topo */
   right: 300px; /* 10px da direita */
 }
 
 .caixa-subtitulo {
     display: inline-block;
-    background-color: rgba(15, 9, 107, 0.95);
+    background-color: rgba(199, 7, 190, 0.95);
     padding: 12px 100px;
     transform: rotate(-1.5deg);
     position: absolute;
-  top: 400px;  /* 20px do topo */
+  top: 420px;  /* 20px do topo */
   right: 454px; /* 10px da direita */
    color: #ffffff;
     box-shadow: 0 5px 20px rgba(0,0,0,0.4);
+}
+
+.mulher-gritando{
+    position: absolute;
+  top: 300px;  
+  right: 2px; 
+}
+
+.hepburn{
+  position: absolute;
+  top: 40px;  
+  right: 1000px; 
+}
+
+.iconic{
+    position: absolute;
+  top:10px;  
+  right: 50px; 
+}
+
+.imjgirl{
+    position: absolute;
+  top:40px;  
+  right: 900px; 
+}
+
+.lauper{
+  position: absolute;
+  top:10px;  
+  right: 550px; 
+}
+
+.btn-proximo {
+    position: absolute;
+  right: 550px; 
+    bottom: 50px;
+    z-index: 3; /* Botão fica acima de tudo */
+    background-color: #ffffff;
+    color: #2d1650;
+    padding: 15px 50px;
+    border: none;
+    border-radius: 1000px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+    transition: 0.3s ease-out;
 }
 
 
